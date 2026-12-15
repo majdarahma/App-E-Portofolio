@@ -2206,12 +2206,130 @@ main .page-link-card small {
   }
 }
 
+.hero-art-photo .hero-photo-frame {
+  animation: liyana-hero-float-fix 5.2s ease-in-out infinite !important;
+  transform-origin: center 60%;
+  will-change: transform;
+}
+
+.hero-art-photo .hero-photo-frame img {
+  animation: liyana-hero-image-drift-fix 8s ease-in-out infinite alternate !important;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.profile-grid .profile-avatar {
+  animation: liyana-profile-float-fix 5.8s ease-in-out infinite !important;
+  animation-delay: -1s !important;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.profile-grid .profile-avatar img {
+  animation: liyana-profile-image-drift-fix 8.5s ease-in-out infinite alternate !important;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+@keyframes liyana-hero-float-fix {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, -14px, 0) rotate(0.6deg);
+  }
+}
+
+@keyframes liyana-hero-image-drift-fix {
+  0% {
+    transform: scale(1.17) translate3d(-0.3%, 0, 0);
+  }
+  100% {
+    transform: scale(1.23) translate3d(0.3%, -0.8%, 0);
+  }
+}
+
+@keyframes liyana-profile-float-fix {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, -11px, 0) rotate(-0.5deg);
+  }
+}
+
+@keyframes liyana-profile-image-drift-fix {
+  0% {
+    transform: scale(1.13) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.19) translate3d(0.4%, -0.7%, 0);
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-art-photo .hero-photo-frame {
+    animation-duration: 5.8s !important;
+  }
+
+  .profile-grid .profile-avatar {
+    animation-duration: 6.2s !important;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .hero-photo-frame,
-  .hero-photo-frame img,
-  .profile-avatar,
-  .profile-avatar img {
+  .hero-art-photo .hero-photo-frame,
+  .hero-art-photo .hero-photo-frame img,
+  .profile-grid .profile-avatar,
+  .profile-grid .profile-avatar img {
     animation: none !important;
     will-change: auto;
+  }
+}
+
+.hero-art-photo .hero-photo-frame {
+  animation: liyana-hero-float-fix 5.2s ease-in-out infinite !important;
+  transform-origin: center 60%;
+  will-change: transform;
+}
+
+.hero-art-photo .hero-photo-frame img {
+  animation: liyana-hero-image-drift-fix 8s ease-in-out infinite alternate !important;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.profile-grid .profile-avatar {
+  animation: liyana-profile-float-fix 5.8s ease-in-out infinite !important;
+  animation-delay: -1s !important;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.profile-grid .profile-avatar img {
+  animation: liyana-profile-image-drift-fix 8.5s ease-in-out infinite alternate !important;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-art-photo .hero-photo-frame {
+    animation: liyana-hero-float-fix 5.2s ease-in-out infinite !important;
+  }
+
+  .hero-art-photo .hero-photo-frame img {
+    animation: liyana-hero-image-drift-fix 8s ease-in-out infinite alternate !important;
+  }
+
+  .profile-grid .profile-avatar {
+    animation: liyana-profile-float-fix 5.8s ease-in-out infinite !important;
+    animation-delay: -1s !important;
+  }
+
+  .profile-grid .profile-avatar img {
+    animation: liyana-profile-image-drift-fix 8.5s ease-in-out infinite
+      alternate !important;
   }
 }
