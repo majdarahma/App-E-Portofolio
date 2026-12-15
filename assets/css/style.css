@@ -373,7 +373,7 @@ p {
   margin-top: 31px;
   color: var(--muted);
   font-family: var(--serif);
-  font-size: 15px;
+  font-size: 13px;
   font-style: italic;
 }
 .note-star {
@@ -1535,7 +1535,7 @@ html[data-theme="dark"] .monogram-card {
   margin: 0;
   color: #c3d1e6;
   font-family: var(--serif);
-  font-size: 15px;
+  font-size: 13px;
   font-style: italic;
 }
 .back-top-inline {
@@ -1557,7 +1557,7 @@ html[data-theme="dark"] .monogram-card {
   padding-bottom: 17px;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
   color: #9eb2d1;
-  font-size: 11px;
+  font-size: 13px;
   text-align: center;
 }
 .footer-bottom > span {
@@ -1795,7 +1795,7 @@ code {
     display: block;
     max-width: 100%;
     margin: 0;
-    font-size: 15px;
+    font-size: 13px;
     line-height: 1.6;
     text-align: center;
   }
