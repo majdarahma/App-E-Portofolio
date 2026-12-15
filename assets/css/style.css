@@ -2150,3 +2150,68 @@ main .page-link-card small {
   text-align-last: left;
   text-justify: inter-word;
 }
+
+.hero-photo-frame,
+.profile-avatar {
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.hero-photo-frame {
+  animation: liyana-portrait-float 7s ease-in-out infinite;
+}
+
+.hero-photo-frame img {
+  transform-origin: center center;
+  animation: liyana-portrait-breathe 11s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.profile-avatar {
+  animation: liyana-portrait-float 7.6s ease-in-out infinite;
+  animation-delay: -1.4s;
+}
+
+.profile-avatar img {
+  transform-origin: center center;
+  animation: liyana-profile-breathe 10s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes liyana-portrait-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0);
+  }
+}
+
+@keyframes liyana-portrait-breathe {
+  0% {
+    transform: scale(1.17) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.205) translate3d(0, -2px, 0);
+  }
+}
+
+@keyframes liyana-profile-breathe {
+  0% {
+    transform: scale(1.13) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.17) translate3d(0, -2px, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-photo-frame,
+  .hero-photo-frame img,
+  .profile-avatar,
+  .profile-avatar img {
+    animation: none !important;
+    will-change: auto;
+  }
+}
