@@ -370,7 +370,7 @@ p {
   background: var(--surface);
 }
 .hero-note {
-  margin-top: 31px;
+  margin-top: 23px;
   color: var(--muted);
   font-family: var(--serif);
   font-size: 13px;
@@ -2141,4 +2141,12 @@ code {
   .page-link-card {
     min-height: 130px;
   }
+}
+
+main p:not(.eyebrow):not(.card-kicker),
+main blockquote,
+main .page-link-card small {
+  text-align: justify;
+  text-align-last: left;
+  text-justify: inter-word;
 }
